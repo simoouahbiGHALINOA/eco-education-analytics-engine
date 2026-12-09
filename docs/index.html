@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Education learning analytics engine for completion, assessment performance, and cohort trends.">
+  <title>Education Analytics Engine</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,system-ui,sans-serif;background:#101021;color:#f1edff}body{margin:0;background:radial-gradient(circle at 85% 4%,#39275f 0,transparent 32rem),#101021}main{max-width:980px;margin:auto;padding:56px 24px}.eyebrow{color:#c3a7ff;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700}h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;margin:16px 0}.lead{max-width:700px;color:#c5bfd8;font-size:1.15rem;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:36px 0}.card{background:#1b1930;border:1px solid #383253;border-radius:16px;padding:22px}.card h2{color:#d0baff;font-size:1.1rem}.card p{color:#c5bfd8;line-height:1.6}.pill{display:inline-block;border:1px solid #554283;border-radius:999px;padding:7px 12px;color:#d4beff;font-size:.86rem}a{color:#c6a9ff}footer{color:#aaa2c3;margin-top:32px;font-size:.9rem}
+  </style>
+</head>
+<body><main>
+  <div class="eyebrow">Education learning analytics ? Go</div>
+  <h1>Turn learning records into cohort trends.</h1>
+  <p class="lead">A stateless analytics engine that reports weighted course completion, normalized assessment averages, and chronological cohort movement?without a database or opaque predictive scoring.</p>
+  <span class="pill">Completion ? Assessment ? Trends</span>
+  <section class="grid" aria-label="Analytics capabilities">
+    <article class="card"><h2>Course completion</h2><p>Calculates completed lessons against assigned lessons, preserving a weighted cohort rate across courses and learners.</p></article>
+    <article class="card"><h2>Assessment performance</h2><p>Normalizes scores to percentages and computes cohort averages with clear, consistent treatment of each assessment.</p></article>
+    <article class="card"><h2>Cohort trends</h2><p>Orders monthly snapshots and reports completion and assessment deltas from the previous observed period.</p></article>
+  </section>
+  <p>Run locally: <code>go run ./cmd/demo</code> ? Validate: <code>go test ./...</code></p>
+  <p><a href="architecture.md">Architecture notes</a> ? <a href="https://github.com/simoouahbiGHALINOA/eco-education-analytics-engine">Source repository</a> ? <a href="chat.html">Project chat</a></p>
+  <footer>Descriptive cohort indicators are not causal findings or individual predictions. Review data access, consent, and interpretation policies before deployment.</footer>
+</main></body>
+</html>
