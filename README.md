@@ -1,10 +1,18 @@
 # eco-education-analytics-engine
 
-A streaming analytics engine that computes reproducible aggregates with bounded windows.
+A deterministic Go analytics library for course completion, assessment performance, and cohort trends over monthly reporting periods.
 
-## Domain
+## What it computes
 
-This repository implements education operations behavior around learners and activity records.
+`internal/analyticsengine.Analyze` accepts lesson-progress and assessment records and returns:
+
+- Cohort completion as total completed lessons ? total assigned lessons (weighted by lesson counts).
+- Cohort assessment average as the arithmetic mean of each assessment's normalized percentage score.
+- Chronologically ordered monthly cohort trends with completion- and assessment-point deltas from the prior observed month.
+- Learner counts across the union of progress and assessment participants, including cohorts that have only assessment data.
+- Validation for IDs, `YYYY-MM` periods, duplicates, progress bounds, and finite assessment scores within their maximums.
+
+This is a stateless library; it performs no network, storage, or student-data retention.
 
 ## Run
 
@@ -23,9 +31,4 @@ go build ./...
 
 ## Architecture
 
-- Typed domain model
-- Explicit validation and invariants
-- Deterministic core logic
-- Command-line demonstration
-- Unit tests
-- GitHub Actions CI
+See [docs/architecture.md](docs/architecture.md). A static product overview is at [docs/index.html](docs/index.html).
