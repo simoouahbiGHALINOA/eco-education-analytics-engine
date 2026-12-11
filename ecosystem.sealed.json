@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-education-analytics-engine",
+  "iv": "CBgM6y-BA6ExsEro",
+  "authTag": "x09z9WZzJ_PLV_vlrFduaA",
+  "ciphertext": "Ap-3d0oUCZa37ocWd1R2ws6yrwBbRxOtnBlOSvEIP5huAxTBYN-vK_TZC3I8FIXtCEoDEMH9G9AEipG28Lm8h6zfFH-aJ3FIS8g63QMBToqkN_kGzTxhkcsoZ94WDSWwo_JP_QuSsNLPqhlzwRMeBBtPq-nBPjKHMZGWAV2_RDqaxG0TWqxOOMqZ_mwghvYNY0FaLzP-e0N_ZFkXGiHlVUCDrL3WBD0tZjm6zuIa24PZgkxkXK1pd4gzySBzFtLIWjBW_QlsPbBcLbYY655FML2u_Kq3MZKkJgdDAMskiFMy-29OO_cdf8GLmclbQRyPdtpwfVbNqzrRwmcAI5hpC-daSPdrMPUI0PrLZ7tV5z1pYZArB7qbXC8qMCdq80V2iM4o6Cq3Rl8sfwl4TRNfV3CYZAo0uogOtUIM1HXtxnH3FiRaY8bDAqUxng5V3cieGdpEyki5uF31MrPcPyxwAClI1JPftiT_t-sgRcEWdU9m5zLIk5Leksp0BmtQTYhlug7YE9q_6FCDJypOxQf_zkM-DZ4gC29crdkAby7PYTCZeUx7ErdV9oAWVbMdoB9Mdpcj9K93OfrfYOcs2JY8XxWkAsEgQDGN9aEyBkMPLf_NiT8-oe4Ek9ZFvVwktIe5E8gHpOwJ5rUBzWmwJTlxBdo8eH8JwKAl-ic-8YuuryZLp2B7kEPqz6HhwVex3YVDmu1a6JzEo9q6JUbRnMqLIW8AyiHf9Fg071ex2L5l7G8zUiv-hiYSeSdhQDToE9073tpxBjhQDJ9QztpEhGrGgA",
+  "encryptedAt": "2026-12-11T06:36:30.895Z"
+}
