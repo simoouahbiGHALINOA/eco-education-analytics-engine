@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-education-analytics-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-education-analytics-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-education-analytics-engine/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Education Analytics Engine** - Go education analytics engine computing course completion, assessment performance, and cohort trends.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-education-analytics-engine/](https://simoouahbighalinoa.github.io/eco-education-analytics-engine/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
